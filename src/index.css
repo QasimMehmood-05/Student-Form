@@ -1,0 +1,38 @@
+
+@import "tailwindcss";
+
+/* Semantic application colors */
+:root {
+  --background: var(--color-blue-50);
+  --primary: var(--color-blue-500);
+  --primary-hover: var(--color-blue-600);
+  --primary-pressed: var(--color-blue-700);
+
+  --error: var(--color-red-500);
+  --success: var(--color-green-500);
+  --amber: var(--color-yellow-500);
+
+  --text-default: var(--color-gray-900);
+}
+
+/* Register semantic colors with Tailwind */
+@theme inline {
+  --color-background: var(--background);
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-primary-pressed: var(--primary-pressed);
+  --color-error: var(--error);
+  --color-success: var(--success);
+  --color-amber: var(--amber);
+  --color-text-default: var(--text-default);
+}
+
+body {
+  background-color: var(--background);
+  color: var(--text-default);
+  font-family: Arial, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
