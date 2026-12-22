@@ -210,7 +210,7 @@ export default function UploadNotes() {
                             id="file-picker"
                             ref={fileInput}
                             type="file"
-                            accept=".pdf,.pptx,.docx"
+                            accept=".pdf"
                             className="sr-only"
                             onChange={e => handleFile(e.target.files?.[0])}
                         />
@@ -257,7 +257,7 @@ export default function UploadNotes() {
                                     <button type="button" onClick={() => {
                                         setFile(null);
                                         fileInput.current.value = "";
-                                    }} className="text-error">
+                                    }} className="text-error cursor-pointer">
                                         Remove
                                     </button>
                                 </div>

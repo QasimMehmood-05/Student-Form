@@ -28,7 +28,7 @@ const Header = () => {
                     </div>
 
                     <div className="hidden text-sm font-medium text-gray-600 sm:block">
-                        Share knowledge. Help students grow.
+                        Share Your knowledge
                     </div>
 
                 </div>
