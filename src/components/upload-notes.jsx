@@ -66,12 +66,12 @@ export default function UploadNotes() {
 
         const allowedTypes = [
             "application/pdf",
-            "application/vnd.openxmlformats-officedocument.presentationml.presentation",
-            "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+            // "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+            // "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
         ];
 
         if (!allowedTypes.includes(selectedFile.type)) {
-            setMessage("Please upload a PDF, PPTX or DOCX file.");
+            setMessage("Please upload a PDF file.");
             return;
         }
 
@@ -155,7 +155,7 @@ export default function UploadNotes() {
                         <h3 className="font-semibold">Note Details</h3>
 
                         <div>
-                            <label htmlFor="title" className={labelClass}>Note Title *</label>
+                            <label htmlFor="title" className={labelClass}>Note Title </label>
                             <input id="title" name="title" value={formData.title}
                                 onChange={updateField} required
                                 placeholder="Enter note title" className={inputClass} />
@@ -163,12 +163,12 @@ export default function UploadNotes() {
 
                         <div>
                             <label htmlFor="university" className={labelClass}>University </label>
-                            <input id="university" name="university" list="universities"
+                            <input type="search" id="university" title='university name' name="university" 
                                 value={formData.university} onChange={updateField}
                                 required placeholder="Enter university" className={inputClass} />
-                            <datalist id="universities">
+                            {/* <datalist id="universities">
                                 {universities.map(u => <option key={u} value={u} />)}
-                            </datalist>
+                            </datalist> */}
                         </div>
 
                         <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
@@ -202,8 +202,8 @@ export default function UploadNotes() {
                     {/* File upload */}
                     <section className="rounded-xl border border-primary/15 bg-white p-4">
                         <h3 className="font-semibold">Attachment</h3>
-                        <p className="mb-3 mt-1 text-xs text-text-default/60">
-                            PDF, PPTX or DOCX · Maximum 10 MB
+                        <p className="mb-3 mt-1 text-xm text-text-default/60">
+                            File Should be <strong>(PDF)</strong> Max-size<strong>:10MB</strong>
                         </p>
 
                         <input
