@@ -162,7 +162,7 @@ export default function UploadNotes() {
                         </div>
 
                         <div>
-                            <label htmlFor="university" className={labelClass}>University *</label>
+                            <label htmlFor="university" className={labelClass}>University </label>
                             <input id="university" name="university" list="universities"
                                 value={formData.university} onChange={updateField}
                                 required placeholder="Enter university" className={inputClass} />
@@ -173,7 +173,7 @@ export default function UploadNotes() {
 
                         <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
                             <div>
-                                <label htmlFor="department" className={labelClass}>Department *</label>
+                                <label htmlFor="department" className={labelClass}>Department </label>
                                 <select id="department" name="department"
                                     value={formData.department} onChange={updateField}
                                     className={inputClass}>
@@ -182,7 +182,7 @@ export default function UploadNotes() {
                             </div>
 
                             <div>
-                                <label htmlFor="semester" className={labelClass}>Semester *</label>
+                                <label htmlFor="semester" className={labelClass}>Semester </label>
                                 <select id="semester" name="semester"
                                     value={formData.semester} onChange={updateField}
                                     className={inputClass}>
@@ -192,7 +192,7 @@ export default function UploadNotes() {
                         </div>
 
                         <div>
-                            <label htmlFor="course" className={labelClass}>Course *</label>
+                            <label htmlFor="course" className={labelClass}>Course </label>
                             <input id="course" name="course" value={formData.course}
                                 onChange={updateField} required
                                 placeholder="e.g. CS-301 Operating Systems" className={inputClass} />
