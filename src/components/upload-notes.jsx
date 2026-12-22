@@ -50,7 +50,7 @@ export default function UploadNotes() {
         title: "",
         university: "",
         department: "Computer Science",
-        semester: "Semester 4",
+        semester: "Semester 1",
         course: "",
     });
 
@@ -133,7 +133,7 @@ export default function UploadNotes() {
                     {/* Resource type */}
                     <section className="rounded-xl border border-primary/15 bg-white p-4">
                         <h3 className="mb-3  font-semibold">Resource Type</h3>
-                        <div className="flex flex-wrap gap-2">
+                        <div className="flex flex-wrap gap-3">
                             {resourceTypes.map(type => (
                                 <button
                                     key={type}
